@@ -8,6 +8,27 @@ Builds two admin pages: a live Lighthouse audit and GDPR-compliant visitor analy
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in English; the agent answers in your language.
 
+## Features
+
+- Mode 1: reads your site's code, runs a technical audit and turns it into a scored, branded dashboard.
+- Mode 2: adds privacy-friendly visitor tracking (Supabase) and a behavior analytics dashboard.
+- Uses your site's own colors and fonts so the dashboard looks like part of your brand.
+- Asks about requirements first, before writing any code.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Build me a technical audit dashboard for this website
+
+> Add analytics to my site and show me where visitors click and drop off
+
+> Give me one page that shows my site's health score
+
+## What you get
+
+A single dashboard file (and, in mode 2, the tracker and database tables).
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -38,6 +59,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتعمل داشبورد بيفحص موقعك تقنياً، أو بتضيف تتبع للزوار وداشبورد بيوريك سلوكهم.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/website-audit-and-analytics-dashboard-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
